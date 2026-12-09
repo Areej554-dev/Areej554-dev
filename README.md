@@ -1,6 +1,6 @@
 <!-- Profile README: cybersecurity-focused, with a compact development section -->
 
-<h1 align="center">Alisha Areej</h1>
+<h1 align="center">Alisha Areej Kamran</h1>
 <h3 align="center">IT Student · Cybersecurity Learner · Network Security & SOC</h3>
 
 <p align="center">

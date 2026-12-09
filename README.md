@@ -1,88 +1,58 @@
 # Hi, I'm Alisha Areej 👋
 
-### Web Developer • BS IT Student
+### Information Technology Student | Aspiring Cybersecurity Researcher
 
-JavaScript • React • Next.js • Node.js
+I'm a fifth-semester Information Technology student at the **University of Chakwal, Pakistan**, building practical skills and knowledge in cybersecurity.
 
----
-
-## 👩‍💻 About Me
-
-I'm a BS IT student passionate about web development and
-building practical software projects.
-
-I enjoy turning ideas into responsive, user-friendly web
-applications while continuously improving my programming
-and problem-solving skills.
-
-Currently, I'm expanding my knowledge of React, Next.js,
-backend development, REST APIs, and Python.
+I'm interested in understanding how vulnerabilities affect systems and applications, how security incidents can be investigated, and how digital infrastructure can be better protected.
 
 ---
 
-## 🛠️ Tech Stack
+## 🔐 Cybersecurity Interests
 
-### Languages
+- Network and Systems Security
+- Vulnerability Analysis
+- Web Application Security
+- Digital Forensics
+- Defensive Security and Blue Team Operations
+- Privacy and Information Security
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,cpp" />
-</p>
+## 🛠️ Technical Skills
 
-### Frontend
+- **Programming:** Python, JavaScript
+- **Operating Systems:** Linux
+- **Networking:** Networking fundamentals, SMB analysis
+- **Web Security Topics:** SQL Injection, IDOR, Cross-Site Scripting (XSS), Path Traversal
+- **Platforms:** PortSwigger Web Security Academy, Blue Team Labs Online, Google Colab
+- **Development Background:** React, Next.js, Node.js, Express, MongoDB, HTML, CSS
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
-</p>
+## 🧪 Practical Cybersecurity Work
 
-### Backend
+- **MS17-010 and SMB:** Completed controlled lab exercises exploring the MS17-010 vulnerability and SMB-related security weaknesses.
+- **Web Application Security:** Practised SQL Injection, IDOR, XSS, and Path Traversal through PortSwigger Web Security Academy labs.
+- **Digital Forensics:** Completed practical exercises involving the examination and analysis of digital evidence.
+- **Blue Team Labs:** Worked through hands-on defensive security and investigation exercises on Blue Team Labs Online.
+- **Cybersecurity Language Model Experiment:** Deployed a 27-billion-parameter cybersecurity language model using Google Colab and tested its responses to cybersecurity-related questions.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
+## 💻 Development Background
 
-### Database
+Before focusing on cybersecurity, I built web development projects using technologies such as React, Next.js, JavaScript, and Node.js. I’m keeping this work as part of my portfolio because software development knowledge is valuable when learning to assess and secure applications.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb" />
-</p>
-
-### Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| 🛒 [Cartiva](https://cartiva-iota.vercel.app/) | A full-stack e-commerce web application featuring product browsing, search, category filtering, sorting, and MongoDB Atlas integration. | Next.js • React • JavaScript • MongoDB • Mongoose • Vercel |
-| 🎵 [Spotify Clone](https://github.com/Areej554-dev/spotify-clone) | A responsive Spotify-inspired web player interface with a clean and interactive UI. | HTML • CSS • JavaScript |
-| 🔐 [Password Vault](https://github.com/Areej554-dev/password-vault-react.git) | A user-friendly password manager for storing and managing website credentials locally. | React • Vite • JavaScript • Tailwind CSS • Local Storage |
-| 🔗 [URL Shortener](https://github.com/Areej554-dev/url-shortener) | A web application designed to generate shorter and more manageable URLs. | Express.js • MongoDB |
-| 🐦 [Twitter Clone](https://github.com/Areej554-dev/twitter-clone) | A responsive Twitter-inspired interface focused on recreating the platform's core visual experience. | HTML • Tailwind CSS |
-| 💱 [Currency Converter](https://github.com/Areej554-dev/currency-converter) | A currency conversion application that fetches exchange-rate data through an API. | HTML • CSS • JavaScript • API |
-
----
+You can still explore my development projects in my repositories.
 
 ## 🌱 Currently Learning
 
-- Python
-- Next.js
-- Backend Development
-- REST APIs
-- MongoDB
+- Strengthening my foundations in network and systems security
+- Practising vulnerability identification and analysis
+- Developing my understanding of digital forensics and defensive security
+- Improving Python and Linux skills through practical work
+
+## 🤝 Connect With Me
+
+- **LinkedIn:** [Alisha Areej](https://www.linkedin.com/in/alisha-areej-289856404/)
+- **GitHub:** [Areej554-dev](https://github.com/Areej554-dev)
+- **Email:** [alishaareej84@gmail.com](mailto:alishaareej84@gmail.com)
 
 ---
 
-## 📫 Connect With Me
-
-- 💼 LinkedIn: [Alisha Areej](https://linkedin.com/in/alisha-areej-289856404)
-- 🐙 GitHub: [Areej554-dev](https://github.com/Areej554-dev)
-- 📧 Email: [alishaareej84@gmail.com](mailto:alishaareej84@gmail.com)
-
----
-
-⭐ Thanks for visiting my profile!
+*Learning through hands-on practice, documenting what I discover, and building towards a career in cybersecurity.*
